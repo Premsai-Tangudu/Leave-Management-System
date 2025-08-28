@@ -1,0 +1,49 @@
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.main-title {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 40px;
+  color: #333;
+  text-align: center;
+}
+
+.login-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.login-button {
+  padding: 14px 28px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.login-button.admin {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.login-button.admin:hover {
+  background: linear-gradient(135deg, #e84118, #c23616);
+  transform: translateY(-2px);
+}
+
+.login-button.user {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.login-button.user:hover {
+  background: linear-gradient(135deg, #36b78c, #0f4c75);
+  transform: translateY(-2px);
+}

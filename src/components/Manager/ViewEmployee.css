@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Container */
+.view-employees {
+  background: #fff;
+  padding: 40px 30px;
+  max-width: 1200px;   /* expanded table container */
+  margin: 60px auto;
+  border-radius: 12px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.view-employees h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Table */
+.employee-table {
+  width: 100%;  /* take full width */
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  table-layout: fixed;  /* ensures equal spacing */
+}
+
+/* Table Header */
+.employee-table th {
+  background: #66b2fe;
+  color: #fff;
+  padding: 16px;
+  text-align: center; /* center align headers */
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Table Cells */
+.employee-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 15px;
+  color: #333;
+  text-align: center; /* align all fields properly */
+  word-wrap: break-word;
+}
+
+/* Alternate Row Color */
+.employee-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Buttons inside table (e.g., View, Edit, Delete) */
+.employee-table td button {
+  margin: 0 5px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* View Button (green) */
+.employee-table td button.view {
+  background: #43cea2;
+  color: white;
+}
+.employee-table td button.view:hover {
+  background: #36b78c;
+  transform: translateY(-2px);
+}
+
+/* Edit Button (blue) */
+.employee-table td button.edit {
+  background: #3498db;
+  color: white;
+}
+.employee-table td button.edit:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+}
+
+/* Delete Button (red) */
+.employee-table td button.delete {
+  background: #e74c3c;
+  color: white;
+}
+.employee-table td button.delete:hover {
+  background: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* Message */
+.msg {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #27ae60;
+  font-size: 16px;
+}
+
+/* Back Button */
+.back-button {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #185a9d, #43cea2);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+.back-button:hover {
+  background: linear-gradient(135deg, #0f4c75, #2ecc71);
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.2);
+}
+.back-button:active {
+  transform: scale(0.97);
+}

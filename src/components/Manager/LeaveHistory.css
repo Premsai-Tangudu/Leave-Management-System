@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.leave-history-container {
+  max-width: 900px;
+  margin: 80px;
+  padding: 40px 30px;
+  border-radius: 12px;
+}
+
+.leave-history-container h2 {
+  text-align: center;
+  font-size: 26px;
+  color: #00796b;
+  margin-bottom: 25px;
+}
+
+.leave-table {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 8px;
+
+}
+
+.leave-table th,
+.leave-table td {
+  
+  padding: 14px 12px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.leave-table th {
+  font-size: 16px;
+  font-weight: 600;
+}
+.error {
+  text-align: center;
+  color: #d32f2f;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.leave-history-container p {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+  color: #444;
+}
+

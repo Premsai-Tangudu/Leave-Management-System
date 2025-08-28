@@ -1,0 +1,115 @@
+/* Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card Container */
+.apply-leave-container {
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.15);
+  width: 420px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Heading */
+.apply-leave-container h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Form Layout */
+.apply-leave-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px; /* even spacing between fields */
+}
+
+/* Inputs & Textarea */
+.apply-leave-container input[type="date"],
+.apply-leave-container textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  font-size: 15px;
+  outline: none;
+  background: #f9f9f9;
+  transition: border 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+.apply-leave-container input:focus,
+.apply-leave-container textarea:focus {
+  border-color: #43cea2;
+  box-shadow: 0 0 6px rgba(67, 206, 162, 0.5);
+}
+
+.apply-leave-container textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* Buttons */
+.apply-leave-container button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.apply-leave-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Back Button */
+.back-button {
+  background: #f3f3f3;
+  color: #333;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.back-button:hover {
+  background: #de8c8c;
+}
+
+/* Message */
+.message {
+  margin: 10px 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 15px;
+  color: green;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

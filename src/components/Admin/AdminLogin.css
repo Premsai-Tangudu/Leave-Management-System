@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.admin-login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px; /* space between left and right */
+  width: 90%;
+  max-width: 1000px;
+}
+
+.left-side {
+  flex: 1;
+  text-align: left;
+}
+
+.welcome-title {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.admin-login-container {
+  flex: 1;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.admin-login-container .main-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.admin-login-container input {
+  width: 100%;
+  padding: 14px 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.admin-login-container button {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.admin-login-container button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.admin-login-container .error {
+  color: #e74c3c;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.back-button {
+  background: #bdc3c7;
+  color: #2c3e50;
+  margin-top: 15px;
+}
+
+.back-button:hover {
+  background: #95a5a6;
+  transform: translateY(-2px);
+}

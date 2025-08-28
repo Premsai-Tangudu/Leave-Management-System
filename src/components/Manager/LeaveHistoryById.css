@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+
+  min-height: 100vh;
+}
+
+/* Container */
+.leave-history-email {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Heading */
+.leave-history-email h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Employee ID Input */
+.leave-history-email input[type="text"] {
+  width: 60%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-right: 12px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.leave-history-email input[type="text"]:focus {
+  border-color: #36d1dc;
+  box-shadow: 0 0 8px rgba(54, 209, 220, 0.5);
+}
+
+/* Fetch Button */
+.leave-history-email button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.leave-history-email button:hover {
+  background: linear-gradient(135deg, #36b78c, #0f4c75);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Error Message */
+.error {
+  color: #d32f2f;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+/* Leave Table */
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Table Header */
+.leave-table th {
+  background: #66b2fe;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Table Cells */
+.leave-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+  word-wrap: break-word;
+}
+
+/* Alternate Row Color */
+.leave-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Back Button */
+.back-button {
+  display: inline-block;
+  margin: 30px 0 0 0;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #185a9d, #43cea2);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.back-button:hover {
+  background: linear-gradient(135deg, #0f4c75, #2ecc71);
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.back-button:active {
+  transform: scale(0.97);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .leave-history-email input[type="text"] {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+  .leave-history-email button,
+  .back-button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f7fb;
+}
+
+.leave-history-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.leave-history-container h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.leave-history-table {
+  width: 100%;  /* take full width */
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  table-layout: fixed;  /* ensures equal spacing */
+}
+
+.leave-history-table th,
+.leave-history-table td {
+  border: 1px solid #e0e0e0;
+  padding: 16px 14px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.leave-history-table th {
+  background: #66b2fe;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.leave-history-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.leave-history-table tr:hover {
+  background-color: #eaf3ff;
+  transition: 0.3s ease;
+}
+
+/* ✅ Status Badges */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-approved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.status-cancelled {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+.status-withdrawn {
+  background-color: #fefefe;
+  color: #6c757d;
+  border: 1px solid #dee2e6;
+}
+
+.error {
+  text-align: center;
+  color: #d32f2f;
+  font-weight: 600;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.leave-history-container p {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+  color: #555;
+}
+
+/* Back Button */
+.back-button {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #185a9d, #43cea2);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;   /* removes underline if used with <a> */
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.back-button:hover {
+  background: linear-gradient(135deg, #0f4c75, #2ecc71);
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.back-button:active {
+  transform: scale(0.97);
+}

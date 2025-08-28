@@ -1,0 +1,107 @@
+/* Page Layout */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.page-container {
+  display: flex;
+  width: 90%;
+  max-width: 1000px;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Left Side - Title */
+.left-side {
+  flex: 1;
+  color: #ffffff;
+}
+
+.left-side .main-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.4;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Right Side - Login Box */
+.login-container {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.login-container .sub-title {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #34495e;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 14px 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-container input:focus {
+  border-color: #36d1dc;
+  outline: none;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-container button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/* Back Button */
+.login-container .back-button {
+  background: #e74c3c;
+}
+
+.login-container .back-button:hover {
+  background: #c0392b;
+}
+
+/* Error Message */
+.login-container .error {
+  color: #e74c3c;
+  font-weight: 600;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+
+}
+
+/* Container */
+.leave-requests {
+  background: #fff;
+  padding: 40px 30px;
+  max-width: 1200px;  /* expanded width */
+  margin: 60px auto;
+  border-radius: 12px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.leave-requests h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Status / Message */
+.status-msg {
+  text-align: center;
+  color: #27ae60;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* No data message */
+.no-data {
+  text-align: center;
+  font-size: 16px;
+  color: #777;
+  margin-top: 20px;
+}
+
+/* Table */
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  table-layout: fixed;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+.leave-table th {
+  background: #66b2fe;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Table Cells */
+.leave-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 15px;
+  color: #333;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+/* Alternate Row Color */
+.leave-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Buttons inside table */
+.leave-table td button {
+  margin: 0 5px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Approve Button (green) */
+.leave-table td button.approve {
+  background: #43cea2;
+  color: white;
+}
+.leave-table td button.approve:hover {
+  background: #36b78c;
+  transform: translateY(-2px);
+}
+
+/* Reject Button (red) */
+.leave-table td button.reject {
+  background: #e74c3c;
+  color: white;
+}
+.leave-table td button.reject:hover {
+  background: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* Back Button */
+.back-button {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #185a9d, #43cea2);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+.back-button:hover {
+  background: linear-gradient(135deg, #0f4c75, #2ecc71);
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.2);
+}
+.back-button:active {
+  transform: scale(0.97);
+}
+

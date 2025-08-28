@@ -1,0 +1,195 @@
+/* 🌟 Dashboard Container */
+.admin-dashboard {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  color: #333;
+}
+
+/* 🔹 Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #023e8a;
+  color: #fff;
+  padding: 18px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* 🔘 Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Logout */
+.logout-btn {
+  background: #d62828;
+  color: #fff;
+  padding: 8px 16px;
+}
+
+.logout-btn:hover {
+  background: #b51d1d;
+}
+
+/* Section Panels */
+section {
+  margin-top: 25px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+section:hover {
+  transform: translateY(-2px);
+}
+
+/* Titles */
+h2 {
+  margin-bottom: 20px;
+  color: #023e8a;
+  font-size: 22px;
+  font-weight: 600;
+  border-left: 5px solid #0077b6;
+  padding-left: 10px;
+}
+
+/* Forms & Inputs */
+.employee-form input,
+.employee-form select,
+.search-box input,
+.holiday-form input,
+.holiday-form select {
+  margin: 7px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 220px;
+  transition: border 0.2s, box-shadow 0.2s;
+  font-size: 14px;
+}
+
+.employee-form input:focus,
+.search-box input:focus,
+.holiday-form input:focus,
+.employee-form select:focus {
+  outline: none;
+  border: 1px solid #0077b6;
+  box-shadow: 0 0 5px rgba(0,119,182,0.3);
+}
+
+/* Primary Action Buttons */
+.employee-form button,
+.search-box button,
+.holiday-form button {
+  padding: 10px 16px;
+  margin: 7px;
+  background: #0077b6;
+  color: #fff;
+}
+
+.employee-form button:hover,
+.search-box button:hover,
+.holiday-form button:hover {
+  background: #023e8a;
+}
+
+/* Danger Button */
+.delete-btn {
+  background: #e63946;
+  color: white;
+  padding: 7px 14px;
+}
+
+.delete-btn:hover {
+  background: #c1121f;
+}
+
+/* 📊 Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+  font-size: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+table th,
+table td {
+  border: 1px solid #eee;
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background: #0077b6;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+table tr:hover {
+  background: #f1faff;
+  transition: 0.2s ease-in-out;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    text-align: left;
+  }
+
+  .employee-form input,
+  .employee-form select,
+  .search-box input,
+  .holiday-form input {
+    width: 100%;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  button {
+    width: 100%;
+    margin: 6px 0;
+  }
+}
